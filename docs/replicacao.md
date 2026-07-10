@@ -127,7 +127,11 @@ Na primeira execução, o pipeline baixa todos os dados (pode levar de 5 a 30 mi
 
 ```bash
 streamlit run src/app/dashboard.py
+# ou simplesmente:
+make dashboard
 ```
+
+O painel abrirá em `http://localhost:8501`. **Clique em qualquer município no mapa** para atualizar o painel lateral com os dados daquele território. O mesmo efeito pode ser obtido usando o selectbox "Selecionar município" no menu lateral.
 
 O painel abrirá em http://localhost:8501 com o mapa coroplético do estado escolhido.
 

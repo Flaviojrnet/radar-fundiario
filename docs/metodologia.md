@@ -140,6 +140,24 @@ Os resultados são exportados em `data/processed/sensibilidade_PE.csv`.
 
 ---
 
+## Painel interativo — decisões de UX
+
+### Interação mapa → painel
+
+O painel Streamlit (`src/app/dashboard.py`) implementa seleção de município por clique no mapa coroplético. A captura usa o mecanismo `returned_objects=["last_object_clicked_tooltip"]` do componente `streamlit-folium`, que devolve o tooltip do polígono clicado — preenchido com o nome do município. A seleção é armazenada em `st.session_state` e persiste entre re-renderizações.
+
+Quando um município é selecionado, o painel lateral exibe:
+- Banner identificando a origem da seleção (clique no mapa, filtro do sidebar ou padrão)
+- Escore com destaque visual e ranking
+- Gráfico de barras com os três indicadores normalizados (I1, I2, I3)
+- Métricas de famílias assentadas/sem titulação, área total/certificada e processos judiciais
+
+### Exibição de valores ausentes
+
+Municípios sem assentamento (86 de 185), sem parcela SIGEF certificada (3) ou sem processo judicial registrado (54) não são penalizados com zero — o escore é construído sobre os dados disponíveis. No painel, esses campos exibem `—` (em vez de `0`) para comunicar explicitamente a ausência de dado, evitando leitura equivocada de "zero processos" como ausência de irregularidade.
+
+A função `_fmt()` centraliza essa lógica: retorna `"—"` para valores nulos, NaN ou zero sem sentido semântico, e formata com separador de milhar para valores positivos.
+
 ## Referências metodológicas
 
 - INCRA. *Manual de Obtenção de Terras e Perícia Judicial*. Brasília, 2023.

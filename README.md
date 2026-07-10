@@ -24,12 +24,16 @@ A metodologia é descrita em detalhes em [`docs/metodologia.md`](docs/metodologi
 
 ## Demonstração rápida
 
-```
-python -m src.pipeline   # baixa dados e calcula o escore
-streamlit run src/app/dashboard.py   # abre o painel em localhost:8501
+```bash
+python -m src.pipeline              # baixa dados e calcula o escore (~38 min 1ª vez)
+streamlit run src/app/dashboard.py  # abre o painel em localhost:8501
 ```
 
-O pipeline conclui em aproximadamente 5–20 minutos na primeira execução (download das fontes). Execuções seguintes usam cache e levam menos de 1 minuto.
+O pipeline conclui em aproximadamente 38 minutos na primeira execução (dominado pelo DataJud). Execuções seguintes usam cache e levam menos de 1 minuto.
+
+![Screenshot do painel](docs/screenshot_painel.png)
+
+**Interação com o mapa:** clique em qualquer município do mapa coroplético para atualizar instantaneamente o painel lateral com os três indicadores, o escore e os dados fundiários daquele território. O município selecionado também pode ser escolhido via o filtro no menu lateral.
 
 ---
 
@@ -58,7 +62,7 @@ Nenhuma linha de código precisa ser modificada. O guia completo está em [`docs
 
 ```bash
 # 1. Clonar
-git clone <url-do-repositorio>
+git clone https://github.com/Flaviojrnet/radar-fundiario.git
 cd radar-fundiario
 
 # 2. Instalar dependências
@@ -110,9 +114,12 @@ radar-fundiario/
 │   ├── test_transform.py
 │   └── test_validate.py
 └── docs/
-    ├── fontes.md       # endpoints, schemas e limitações de cada fonte
-    ├── metodologia.md  # fórmula do escore, pesos, análise de sensibilidade
-    └── replicacao.md   # guia passo a passo para rodar em outro estado
+    ├── fontes.md                  # endpoints, schemas e limitações de cada fonte
+    ├── metodologia.md             # fórmula do escore, pesos, análise de sensibilidade
+    ├── replicacao.md              # guia passo a passo para rodar em outro estado
+    ├── relatorio_execucao.md      # o que funcionou, adaptações e limitações encontradas
+    ├── artigo_radar_fundiario_pe.md  # artigo de pesquisa completo
+    └── screenshot_painel.png      # captura do painel interativo
 ```
 
 ---
@@ -177,6 +184,30 @@ Todas as fontes são de acesso público, sem cadastro necessário, exceto a API 
 | Malha municipal IBGE | servicodados.ibge.gov.br | Público — sem autenticação |
 
 Documentação detalhada de cada fonte, incluindo schemas, limitações e histórico de mudanças: [`docs/fontes.md`](docs/fontes.md).
+
+---
+
+## Painel interativo
+
+O painel Streamlit (`make dashboard`) oferece:
+
+- **Mapa coroplético interativo** de Pernambuco colorido pelo escore (amarelo → vermelho)
+- **Clique no município** para atualizar o painel lateral com indicadores individuais, gráfico de barras, métricas de famílias, área e processos
+- **Filtro por município** via selectbox no menu lateral (sincronizado com o mapa)
+- **Tabela Top N** configurável com download em CSV
+- Campos sem dado exibem `—` em vez de `0` (municípios sem assentamento, sem parcela SIGEF ou sem processos judiciais)
+
+---
+
+## Citação
+
+Se utilizar este projeto em pesquisa ou relatório:
+
+```
+Radar Fundiário-PE: Priorização Territorial para Regularização Fundiária a partir de Dados Abertos Federais.
+2º Concurso de Reúso de Dados Abertos da CGU, Edital nº 46/2026.
+https://github.com/Flaviojrnet/radar-fundiario
+```
 
 ---
 

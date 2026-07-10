@@ -257,6 +257,16 @@ A interpretação política desse resultado é relevante: para um Tribunal de Ju
 
 ---
 
+## 7.5 Painel interativo e decisões de comunicação de dados
+
+O painel Streamlit (`src/app/dashboard.py`) foi desenvolvido com ênfase em acessibilidade para técnicos não especializados em análise de dados. As principais decisões de UX fundamentadas nos achados metodológicos são:
+
+**Mapa coroplético interativo.** O mapa de Pernambuco é o elemento central do painel. O clique em qualquer município atualiza instantaneamente o painel lateral com os dados daquele território — indicadores individuais em gráfico de barras, escore em destaque e métricas de famílias, área e processos. A interação usa o mecanismo `returned_objects=["last_object_clicked_tooltip"]` do componente `streamlit-folium`, que captura o nome do município pelo tooltip do polígono clicado e dispara um `st.rerun()` para atualizar o painel sem navegação.
+
+**Exibição de ausência de dado como `—`.** Municípios sem assentamento (86 de 185), sem parcela SIGEF certificada (3) ou sem processo judicial registrado (54) exibem `—` nos respectivos campos, em vez de `0`. Essa decisão é metodologicamente relevante: "zero processos judiciais" em um município com assentamentos ativos pode indicar ausência de acesso ao Judiciário — um sinal de alerta, não de normalidade —, e exibir `0` poderia induzir a leitura equivocada de ausência de problema. O caso de Manari (#8 no ranking) ilustra essa situação: I1 = 100% e I2 = 98%, mas I3 = 0 (nenhum processo registrado).
+
+**Sincronização mapa/sidebar.** O selectbox do menu lateral e o clique no mapa são sincronizados via `st.session_state`, permitindo que o usuário selecione um município por qualquer das duas vias sem inconsistência.
+
 ## 8. Conclusão
 
 O Radar Fundiário-PE demonstra que é possível, com dados abertos federais já disponíveis, construir um instrumento de priorização territorial fundiária metodologicamente defensável, computacionalmente reprodutível e geograficamente exaustivo para os 185 municípios de Pernambuco. Os principais achados de política pública são:
@@ -316,7 +326,7 @@ PNUD — PROGRAMA DAS NAÇÕES UNIDAS PARA O DESENVOLVIMENTO. *Relatório do Des
 | Tempo de execução (cache) | < 5 segundos |
 | Arquivos de saída | `radar_fundiario_PE.csv` (31 KB), `radar_fundiario_PE.geojson` (1,7 MB), relatório de qualidade e análise de sensibilidade em CSV |
 | Licença | MIT |
-| Repositório | https://github.com/[usuario]/radar-fundiario |
+| Repositório | https://github.com/Flaviojrnet/radar-fundiario |
 
 ## Apêndice B — Resumo de achados por mesorregião
 
