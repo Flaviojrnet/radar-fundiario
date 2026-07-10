@@ -23,7 +23,12 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-ROOT = Path(__file__).parent.parent.parent
+# Resolve a raiz do projeto tanto localmente (src/app/dashboard.py)
+# quanto no Streamlit Community Cloud (onde o CWD é a raiz do repositório).
+_here = Path(__file__).parent
+ROOT = _here.parent.parent
+if not (ROOT / "config.yaml").exists():
+    ROOT = Path.cwd()  # fallback para CWD (Streamlit Cloud)
 
 
 @st.cache_data(ttl=3600)
