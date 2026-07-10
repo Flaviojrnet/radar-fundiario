@@ -1,0 +1,1296 @@
+cenario,cod_ibge,municipio,ranking_padrao,ranking_alternativo,variacao
+padrao,2603454,Camaragibe,1,1,0
+padrao,2609204,Maraial,2,2,0
+padrao,2600807,Altinho,3,3,0
+padrao,2603009,Cabrobó,4,4,0
+padrao,2610202,Panelas,5,5,0
+padrao,2608107,João Alfredo,6,6,0
+padrao,2606101,Glória do Goitá,7,7,0
+padrao,2609154,Manari,8,8,0
+padrao,2609303,Mirandiba,9,9,0
+padrao,2608800,Lajedo,10,10,0
+padrao,2613008,São Bento do Una,11,11,0
+padrao,2609808,Orocó,12,12,0
+padrao,2610509,Passira,13,13,0
+padrao,2604205,Catende,14,14,0
+padrao,2612505,Santa Cruz do Capibaribe,15,15,0
+padrao,2601706,Belo Jardim,16,16,0
+padrao,2612208,Salgueiro,17,17,0
+padrao,2603926,Carnaubeira da Penha,18,18,0
+padrao,2602605,Brejo da Madre de Deus,19,19,0
+padrao,2605103,Custódia,20,20,0
+padrao,2611705,Riacho das Almas,21,21,0
+padrao,2615300,Timbaúba,22,22,0
+padrao,2612000,Sairé,23,23,0
+padrao,2611200,Poção,24,24,0
+padrao,2615003,Taquaritinga do Norte,25,25,0
+padrao,2612604,Santa Maria da Boa Vista,26,26,0
+padrao,2606705,Ibirajuba,27,27,0
+padrao,2611309,Pombos,28,28,0
+padrao,2613107,São Caitano,29,29,0
+padrao,2608008,Jataúba,30,30,0
+padrao,2601508,Belém de Maria,31,31,0
+padrao,2604700,Correntes,32,32,0
+padrao,2602100,Bom Conselho,33,33,0
+padrao,2602803,Buíque,34,34,0
+padrao,2606002,Garanhuns,35,35,0
+padrao,2613602,São José do Egito,36,36,0
+padrao,2613305,São Joaquim do Monte,37,37,0
+padrao,2601904,Bezerros,38,38,0
+padrao,2603702,Canhotinho,39,39,0
+padrao,2606903,Iguaracy,40,40,0
+padrao,2601805,Betânia,41,41,0
+padrao,2602407,Brejão,42,42,0
+padrao,2614709,Tacaimbó,43,43,0
+padrao,2600500,Águas Belas,44,44,0
+padrao,2607653,Itambé,45,45,0
+padrao,2611507,Quipapá,46,46,0
+padrao,2614105,Sertânia,47,47,0
+padrao,2613404,São José da Coroa Grande,48,48,0
+padrao,2615805,Tupanatinga,49,49,0
+padrao,2600609,Alagoinha,50,50,0
+padrao,2610905,Pesqueira,51,51,0
+padrao,2605608,Flores,52,52,0
+padrao,2606408,Gravatá,53,53,0
+padrao,2604106,Caruaru,54,54,0
+padrao,2607109,Ingazeira,55,55,0
+padrao,2609402,Moreno,56,56,0
+padrao,2605459,Fernando de Noronha,57,57,0
+padrao,2607901,Jaboatão dos Guararapes,58,58,0
+padrao,2606507,Iati,59,59,0
+padrao,2602902,Cabo de Santo Agostinho,60,60,0
+padrao,2601201,Arcoverde,61,61,0
+padrao,2607505,Itaíba,62,62,0
+padrao,2610004,Palmares,63,63,0
+padrao,2600708,Aliança,64,64,0
+padrao,2610806,Pedra,65,65,0
+padrao,2607208,Ipojuca,66,66,0
+padrao,2613701,São Lourenço da Mata,67,67,0
+padrao,2611408,Primavera,68,68,0
+padrao,2601409,Barreiros,69,69,0
+padrao,2602209,Bom Jardim,70,70,0
+padrao,2604601,Condado,71,71,0
+padrao,2603801,Capoeiras,72,72,0
+padrao,2609709,Orobó,73,73,0
+padrao,2603900,Carnaíba,74,74,0
+padrao,2615508,Tracunhaém,75,75,0
+padrao,2610608,Paudalho,76,76,0
+padrao,2600906,Amaraji,77,77,0
+padrao,2600401,Água Preta,78,78,0
+padrao,2612109,Salgadinho,79,79,0
+padrao,2603108,Cachoeirinha,80,80,0
+padrao,2608701,Lagoa dos Gatos,81,81,0
+padrao,2603603,Camutanga,82,82,0
+padrao,2616407,Vitória de Santo Antão,83,83,0
+padrao,2616308,Vicência,84,84,0
+padrao,2607604,Ilha de Itamaracá,85,85,0
+padrao,2614857,Tamandaré,86,86,0
+padrao,2612901,São Benedito do Sul,87,87,0
+padrao,2609501,Nazaré da Mata,88,88,0
+padrao,2606200,Goiana,89,89,0
+padrao,2606804,Igarassu,90,90,0
+padrao,2615409,Toritama,91,91,0
+padrao,2602308,Bonito,92,92,0
+padrao,2609600,Olinda,93,93,0
+padrao,2605905,Gameleira,94,94,0
+padrao,2605004,Cupira,95,95,0
+padrao,2615904,Tuparetama,96,96,0
+padrao,2610707,Paulista,97,97,0
+padrao,2608206,Joaquim Nabuco,98,98,0
+padrao,2605400,Feira Nova,99,99,0
+padrao,2608305,Jupi,100,100,0
+padrao,2611606,Recife,101,101,0
+padrao,2615706,Triunfo,102,102,0
+padrao,2614600,Tabira,103,103,0
+padrao,2607703,Itapetim,104,104,0
+padrao,2601607,Belém do São Francisco,105,105,0
+padrao,2612703,Santa Maria do Cambucá,106,106,0
+padrao,2614402,Solidão,107,107,0
+padrao,2602506,Brejinho,108,108,0
+padrao,2608057,Jatobá,109,109,0
+padrao,2611533,Quixaba,110,110,0
+padrao,2612471,Santa Cruz da Baixa Verde,111,111,0
+padrao,2603405,Calumbi,112,112,0
+padrao,2603306,Calçado,113,113,0
+padrao,2616183,Vertente do Lério,114,114,0
+padrao,2608255,Jucati,115,115,0
+padrao,2608404,Jurema,116,116,0
+padrao,2614501,Surubim,117,117,0
+padrao,2609105,Machados,118,118,0
+padrao,2614006,Serrita,119,119,0
+padrao,2604155,Casinhas,120,120,0
+padrao,2603207,Caetés,121,121,0
+padrao,2605202,Escada,122,122,0
+padrao,2616001,Venturosa,123,123,0
+padrao,2601102,Araripina,124,124,0
+padrao,2611903,Rio Formoso,125,125,0
+padrao,2600302,Agrestina,126,126,0
+padrao,2604908,Cumaru,127,127,0
+padrao,2604304,Cedro,128,128,0
+padrao,2600104,Afogados da Ingazeira,129,129,0
+padrao,2611804,Ribeirão,130,130,0
+padrao,2616100,Verdejante,131,131,0
+padrao,2609907,Ouricuri,132,132,0
+padrao,2612554,Santa Filomena,133,133,0
+padrao,2616209,Vertentes,134,134,0
+padrao,2612455,Santa Cruz,135,135,0
+padrao,2600054,Abreu e Lima,136,136,0
+padrao,2608453,Lagoa do Carro,137,137,0
+padrao,2612802,Santa Terezinha,138,138,0
+padrao,2602704,Buenos Aires,139,139,0
+padrao,2612307,Saloá,140,140,0
+padrao,2603504,Camocim de São Félix,141,141,0
+padrao,2607802,Itaquitinga,142,142,0
+padrao,2610301,Paranatama,143,143,0
+padrao,2615607,Trindade,144,144,0
+padrao,2610400,Parnamirim,145,145,0
+padrao,2614303,Moreilândia,146,146,0
+padrao,2612406,Sanharó,147,147,0
+padrao,2604502,Chã Grande,148,148,0
+padrao,2608750,Lagoa Grande,149,149,0
+padrao,2608602,Lagoa do Ouro,150,150,0
+padrao,2613206,São João,151,151,0
+padrao,2608909,Limoeiro,152,152,0
+padrao,2613909,Serra Talhada,153,153,0
+padrao,2605707,Floresta,154,154,0
+padrao,2604007,Carpina,155,155,0
+padrao,2615102,Terezinha,156,156,0
+padrao,2607406,Itacuruba,157,157,0
+padrao,2610103,Palmeirina,158,158,0
+padrao,2607307,Ipubi,159,159,0
+padrao,2613800,São Vicente Férrer,160,160,0
+padrao,2614808,Tacaratu,161,161,0
+padrao,2608503,Lagoa de Itaenga,162,162,0
+padrao,2611101,Petrolina,163,163,0
+padrao,2602001,Bodocó,164,164,0
+padrao,2605806,Frei Miguelinho,165,165,0
+padrao,2601003,Angelim,166,166,0
+padrao,2605152,Dormentes,167,167,0
+padrao,2600203,Afrânio,168,168,0
+padrao,2615201,Terra Nova,169,169,0
+padrao,2606606,Ibimirim,170,170,0
+padrao,2613503,São José do Belmonte,171,171,0
+padrao,2614204,Sirinhaém,172,172,0
+padrao,2605301,Exu,173,173,0
+padrao,2609006,Macaparana,174,174,0
+padrao,2605509,Ferreiros,175,175,0
+padrao,2601300,Barra de Guabiraba,176,176,0
+padrao,2607752,Itapissuma,177,177,0
+padrao,2606309,Granito,178,178,0
+padrao,2601052,Araçoiaba,179,179,0
+padrao,2607000,Inajá,180,180,0
+padrao,2604403,Chã de Alegria,181,181,0
+padrao,2611002,Petrolândia,182,182,0
+padrao,2616506,Xexéu,183,183,0
+padrao,2607950,Jaqueira,184,184,0
+padrao,2604809,Cortês,185,185,0
+so_sipra,2603454,Camaragibe,1,2,1
+so_sipra,2609204,Maraial,2,1,-1
+so_sipra,2600807,Altinho,3,6,3
+so_sipra,2603009,Cabrobó,4,4,0
+so_sipra,2610202,Panelas,5,5,0
+so_sipra,2608107,João Alfredo,6,7,1
+so_sipra,2606101,Glória do Goitá,7,8,1
+so_sipra,2609154,Manari,8,12,4
+so_sipra,2609303,Mirandiba,9,10,1
+so_sipra,2608800,Lajedo,10,11,1
+so_sipra,2613008,São Bento do Una,11,9,-2
+so_sipra,2609808,Orocó,12,13,1
+so_sipra,2610509,Passira,13,3,-10
+so_sipra,2604205,Catende,14,14,0
+so_sipra,2612505,Santa Cruz do Capibaribe,15,15,0
+so_sipra,2601706,Belo Jardim,16,16,0
+so_sipra,2612208,Salgueiro,17,17,0
+so_sipra,2603926,Carnaubeira da Penha,18,20,2
+so_sipra,2602605,Brejo da Madre de Deus,19,45,26
+so_sipra,2605103,Custódia,20,19,-1
+so_sipra,2611705,Riacho das Almas,21,23,2
+so_sipra,2615300,Timbaúba,22,18,-4
+so_sipra,2612000,Sairé,23,21,-2
+so_sipra,2611200,Poção,24,26,2
+so_sipra,2615003,Taquaritinga do Norte,25,22,-3
+so_sipra,2612604,Santa Maria da Boa Vista,26,25,-1
+so_sipra,2606705,Ibirajuba,27,28,1
+so_sipra,2611309,Pombos,28,48,20
+so_sipra,2613107,São Caitano,29,24,-5
+so_sipra,2608008,Jataúba,30,29,-1
+so_sipra,2601508,Belém de Maria,31,30,-1
+so_sipra,2604700,Correntes,32,27,-5
+so_sipra,2602100,Bom Conselho,33,32,-1
+so_sipra,2602803,Buíque,34,31,-3
+so_sipra,2606002,Garanhuns,35,33,-2
+so_sipra,2613602,São José do Egito,36,57,21
+so_sipra,2613305,São Joaquim do Monte,37,34,-3
+so_sipra,2601904,Bezerros,38,36,-2
+so_sipra,2603702,Canhotinho,39,35,-4
+so_sipra,2606903,Iguaracy,40,47,7
+so_sipra,2601805,Betânia,41,37,-4
+so_sipra,2602407,Brejão,42,41,-1
+so_sipra,2614709,Tacaimbó,43,40,-3
+so_sipra,2600500,Águas Belas,44,53,9
+so_sipra,2607653,Itambé,45,39,-6
+so_sipra,2611507,Quipapá,46,38,-8
+so_sipra,2614105,Sertânia,47,46,-1
+so_sipra,2613404,São José da Coroa Grande,48,51,3
+so_sipra,2615805,Tupanatinga,49,42,-7
+so_sipra,2600609,Alagoinha,50,65,15
+so_sipra,2610905,Pesqueira,51,55,4
+so_sipra,2605608,Flores,52,69,17
+so_sipra,2606408,Gravatá,53,58,5
+so_sipra,2604106,Caruaru,54,74,20
+so_sipra,2607109,Ingazeira,55,67,12
+so_sipra,2609402,Moreno,56,49,-7
+so_sipra,2605459,Fernando de Noronha,57,98,41
+so_sipra,2607901,Jaboatão dos Guararapes,58,52,-6
+so_sipra,2606507,Iati,59,70,11
+so_sipra,2602902,Cabo de Santo Agostinho,60,59,-1
+so_sipra,2601201,Arcoverde,61,61,0
+so_sipra,2607505,Itaíba,62,71,9
+so_sipra,2610004,Palmares,63,68,5
+so_sipra,2600708,Aliança,64,50,-14
+so_sipra,2610806,Pedra,65,77,12
+so_sipra,2607208,Ipojuca,66,60,-6
+so_sipra,2613701,São Lourenço da Mata,67,63,-4
+so_sipra,2611408,Primavera,68,44,-24
+so_sipra,2601409,Barreiros,69,62,-7
+so_sipra,2602209,Bom Jardim,70,83,13
+so_sipra,2604601,Condado,71,43,-28
+so_sipra,2603801,Capoeiras,72,84,12
+so_sipra,2609709,Orobó,73,85,12
+so_sipra,2603900,Carnaíba,74,86,12
+so_sipra,2615508,Tracunhaém,75,56,-19
+so_sipra,2610608,Paudalho,76,66,-10
+so_sipra,2600906,Amaraji,77,64,-13
+so_sipra,2600401,Água Preta,78,75,-3
+so_sipra,2612109,Salgadinho,79,89,10
+so_sipra,2603108,Cachoeirinha,80,87,7
+so_sipra,2608701,Lagoa dos Gatos,81,90,9
+so_sipra,2603603,Camutanga,82,72,-10
+so_sipra,2616407,Vitória de Santo Antão,83,76,-7
+so_sipra,2616308,Vicência,84,81,-3
+so_sipra,2607604,Ilha de Itamaracá,85,99,14
+so_sipra,2614857,Tamandaré,86,88,2
+so_sipra,2612901,São Benedito do Sul,87,91,4
+so_sipra,2609501,Nazaré da Mata,88,80,-8
+so_sipra,2606200,Goiana,89,54,-35
+so_sipra,2606804,Igarassu,90,78,-12
+so_sipra,2615409,Toritama,91,100,9
+so_sipra,2602308,Bonito,92,94,2
+so_sipra,2609600,Olinda,93,101,8
+so_sipra,2605905,Gameleira,94,73,-21
+so_sipra,2605004,Cupira,95,102,7
+so_sipra,2615904,Tuparetama,96,93,-3
+so_sipra,2610707,Paulista,97,103,6
+so_sipra,2608206,Joaquim Nabuco,98,82,-16
+so_sipra,2605400,Feira Nova,99,104,5
+so_sipra,2608305,Jupi,100,105,5
+so_sipra,2611606,Recife,101,106,5
+so_sipra,2615706,Triunfo,102,107,5
+so_sipra,2614600,Tabira,103,108,5
+so_sipra,2607703,Itapetim,104,109,5
+so_sipra,2601607,Belém do São Francisco,105,111,6
+so_sipra,2612703,Santa Maria do Cambucá,106,110,4
+so_sipra,2614402,Solidão,107,113,6
+so_sipra,2602506,Brejinho,108,114,6
+so_sipra,2608057,Jatobá,109,115,6
+so_sipra,2611533,Quixaba,110,116,6
+so_sipra,2612471,Santa Cruz da Baixa Verde,111,117,6
+so_sipra,2603405,Calumbi,112,118,6
+so_sipra,2603306,Calçado,113,119,6
+so_sipra,2616183,Vertente do Lério,114,121,7
+so_sipra,2608255,Jucati,115,123,8
+so_sipra,2608404,Jurema,116,124,8
+so_sipra,2614501,Surubim,117,112,-5
+so_sipra,2609105,Machados,118,125,7
+so_sipra,2614006,Serrita,119,120,1
+so_sipra,2604155,Casinhas,120,132,12
+so_sipra,2603207,Caetés,121,130,9
+so_sipra,2605202,Escada,122,92,-30
+so_sipra,2616001,Venturosa,123,129,6
+so_sipra,2601102,Araripina,124,126,2
+so_sipra,2611903,Rio Formoso,125,95,-30
+so_sipra,2600302,Agrestina,126,128,2
+so_sipra,2604908,Cumaru,127,122,-5
+so_sipra,2604304,Cedro,128,135,7
+so_sipra,2600104,Afogados da Ingazeira,129,131,2
+so_sipra,2611804,Ribeirão,130,97,-33
+so_sipra,2616100,Verdejante,131,133,2
+so_sipra,2609907,Ouricuri,132,134,2
+so_sipra,2612554,Santa Filomena,133,138,5
+so_sipra,2616209,Vertentes,134,136,2
+so_sipra,2612455,Santa Cruz,135,140,5
+so_sipra,2600054,Abreu e Lima,136,127,-9
+so_sipra,2608453,Lagoa do Carro,137,142,5
+so_sipra,2612802,Santa Terezinha,138,143,5
+so_sipra,2602704,Buenos Aires,139,96,-43
+so_sipra,2612307,Saloá,140,137,-3
+so_sipra,2603504,Camocim de São Félix,141,139,-2
+so_sipra,2607802,Itaquitinga,142,79,-63
+so_sipra,2610301,Paranatama,143,150,7
+so_sipra,2615607,Trindade,144,147,3
+so_sipra,2610400,Parnamirim,145,141,-4
+so_sipra,2614303,Moreilândia,146,152,6
+so_sipra,2612406,Sanharó,147,145,-2
+so_sipra,2604502,Chã Grande,148,154,6
+so_sipra,2608750,Lagoa Grande,149,146,-3
+so_sipra,2608602,Lagoa do Ouro,150,155,5
+so_sipra,2613206,São João,151,149,-2
+so_sipra,2608909,Limoeiro,152,144,-8
+so_sipra,2613909,Serra Talhada,153,153,0
+so_sipra,2605707,Floresta,154,148,-6
+so_sipra,2604007,Carpina,155,151,-4
+so_sipra,2615102,Terezinha,156,157,1
+so_sipra,2607406,Itacuruba,157,158,1
+so_sipra,2610103,Palmeirina,158,161,3
+so_sipra,2607307,Ipubi,159,160,1
+so_sipra,2613800,São Vicente Férrer,160,163,3
+so_sipra,2614808,Tacaratu,161,164,3
+so_sipra,2608503,Lagoa de Itaenga,162,156,-6
+so_sipra,2611101,Petrolina,163,159,-4
+so_sipra,2602001,Bodocó,164,162,-2
+so_sipra,2605806,Frei Miguelinho,165,165,0
+so_sipra,2601003,Angelim,166,167,1
+so_sipra,2605152,Dormentes,167,168,1
+so_sipra,2600203,Afrânio,168,166,-2
+so_sipra,2615201,Terra Nova,169,170,1
+so_sipra,2606606,Ibimirim,170,169,-1
+so_sipra,2613503,São José do Belmonte,171,172,1
+so_sipra,2614204,Sirinhaém,172,171,-1
+so_sipra,2605301,Exu,173,174,1
+so_sipra,2609006,Macaparana,174,173,-1
+so_sipra,2605509,Ferreiros,175,176,1
+so_sipra,2601300,Barra de Guabiraba,176,177,1
+so_sipra,2607752,Itapissuma,177,175,-2
+so_sipra,2606309,Granito,178,178,0
+so_sipra,2601052,Araçoiaba,179,180,1
+so_sipra,2607000,Inajá,180,179,-1
+so_sipra,2604403,Chã de Alegria,181,181,0
+so_sipra,2611002,Petrolândia,182,182,0
+so_sipra,2616506,Xexéu,183,183,0
+so_sipra,2607950,Jaqueira,184,184,0
+so_sipra,2604809,Cortês,185,185,0
+so_sigef,2603454,Camaragibe,1,2,1
+so_sigef,2609204,Maraial,2,102,100
+so_sigef,2600807,Altinho,3,4,1
+so_sigef,2603009,Cabrobó,4,13,9
+so_sigef,2610202,Panelas,5,6,1
+so_sigef,2608107,João Alfredo,6,16,10
+so_sigef,2606101,Glória do Goitá,7,14,7
+so_sigef,2609154,Manari,8,3,-5
+so_sigef,2609303,Mirandiba,9,12,3
+so_sigef,2608800,Lajedo,10,9,-1
+so_sigef,2613008,São Bento do Una,11,33,22
+so_sigef,2609808,Orocó,12,5,-7
+so_sigef,2610509,Passira,13,93,80
+so_sigef,2604205,Catende,14,39,25
+so_sigef,2612505,Santa Cruz do Capibaribe,15,22,7
+so_sigef,2601706,Belo Jardim,16,47,31
+so_sigef,2612208,Salgueiro,17,53,36
+so_sigef,2603926,Carnaubeira da Penha,18,17,-1
+so_sigef,2602605,Brejo da Madre de Deus,19,20,1
+so_sigef,2605103,Custódia,20,61,41
+so_sigef,2611705,Riacho das Almas,21,23,2
+so_sigef,2615300,Timbaúba,22,76,54
+so_sigef,2612000,Sairé,23,60,37
+so_sigef,2611200,Poção,24,34,10
+so_sigef,2615003,Taquaritinga do Norte,25,68,43
+so_sigef,2612604,Santa Maria da Boa Vista,26,63,37
+so_sigef,2606705,Ibirajuba,27,43,16
+so_sigef,2611309,Pombos,28,29,1
+so_sigef,2613107,São Caitano,29,73,44
+so_sigef,2608008,Jataúba,30,48,18
+so_sigef,2601508,Belém de Maria,31,49,18
+so_sigef,2604700,Correntes,32,97,65
+so_sigef,2602100,Bom Conselho,33,74,41
+so_sigef,2602803,Buíque,34,100,66
+so_sigef,2606002,Garanhuns,35,98,63
+so_sigef,2613602,São José do Egito,36,11,-25
+so_sigef,2613305,São Joaquim do Monte,37,86,49
+so_sigef,2601904,Bezerros,38,96,58
+so_sigef,2603702,Canhotinho,39,108,69
+so_sigef,2606903,Iguaracy,40,46,6
+so_sigef,2601805,Betânia,41,77,36
+so_sigef,2602407,Brejão,42,87,45
+so_sigef,2614709,Tacaimbó,43,105,62
+so_sigef,2600500,Águas Belas,44,54,10
+so_sigef,2607653,Itambé,45,115,70
+so_sigef,2611507,Quipapá,46,133,87
+so_sigef,2614105,Sertânia,47,103,56
+so_sigef,2613404,São José da Coroa Grande,48,142,94
+so_sigef,2615805,Tupanatinga,49,104,55
+so_sigef,2600609,Alagoinha,50,37,-13
+so_sigef,2610905,Pesqueira,51,85,34
+so_sigef,2605608,Flores,52,27,-25
+so_sigef,2606408,Gravatá,53,124,71
+so_sigef,2604106,Caruaru,54,38,-16
+so_sigef,2607109,Ingazeira,55,45,-10
+so_sigef,2609402,Moreno,56,140,84
+so_sigef,2605459,Fernando de Noronha,57,1,-56
+so_sigef,2607901,Jaboatão dos Guararapes,58,141,83
+so_sigef,2606507,Iati,59,70,11
+so_sigef,2602902,Cabo de Santo Agostinho,60,148,88
+so_sigef,2601201,Arcoverde,61,144,83
+so_sigef,2607505,Itaíba,62,82,20
+so_sigef,2610004,Palmares,63,130,67
+so_sigef,2600708,Aliança,64,158,94
+so_sigef,2610806,Pedra,65,67,2
+so_sigef,2607208,Ipojuca,66,153,87
+so_sigef,2613701,São Lourenço da Mata,67,145,78
+so_sigef,2611408,Primavera,68,164,96
+so_sigef,2601409,Barreiros,69,149,80
+so_sigef,2602209,Bom Jardim,70,31,-39
+so_sigef,2604601,Condado,71,170,99
+so_sigef,2603801,Capoeiras,72,8,-64
+so_sigef,2609709,Orobó,73,21,-52
+so_sigef,2603900,Carnaíba,74,25,-49
+so_sigef,2615508,Tracunhaém,75,168,93
+so_sigef,2610608,Paudalho,76,150,74
+so_sigef,2600906,Amaraji,77,166,89
+so_sigef,2600401,Água Preta,78,152,74
+so_sigef,2612109,Salgadinho,79,55,-24
+so_sigef,2603108,Cachoeirinha,80,79,-1
+so_sigef,2608701,Lagoa dos Gatos,81,71,-10
+so_sigef,2603603,Camutanga,82,155,73
+so_sigef,2616407,Vitória de Santo Antão,83,169,86
+so_sigef,2616308,Vicência,84,160,76
+so_sigef,2607604,Ilha de Itamaracá,85,7,-78
+so_sigef,2614857,Tamandaré,86,161,75
+so_sigef,2612901,São Benedito do Sul,87,121,34
+so_sigef,2609501,Nazaré da Mata,88,173,85
+so_sigef,2606200,Goiana,89,182,93
+so_sigef,2606804,Igarassu,90,178,88
+so_sigef,2615409,Toritama,91,10,-81
+so_sigef,2602308,Bonito,92,125,33
+so_sigef,2609600,Olinda,93,15,-78
+so_sigef,2605905,Gameleira,94,180,86
+so_sigef,2605004,Cupira,95,19,-76
+so_sigef,2615904,Tuparetama,96,143,47
+so_sigef,2610707,Paulista,97,18,-79
+so_sigef,2608206,Joaquim Nabuco,98,175,77
+so_sigef,2605400,Feira Nova,99,56,-43
+so_sigef,2608305,Jupi,100,41,-59
+so_sigef,2611606,Recife,101,32,-69
+so_sigef,2615706,Triunfo,102,50,-52
+so_sigef,2614600,Tabira,103,42,-61
+so_sigef,2607703,Itapetim,104,44,-60
+so_sigef,2601607,Belém do São Francisco,105,62,-43
+so_sigef,2612703,Santa Maria do Cambucá,106,65,-41
+so_sigef,2614402,Solidão,107,24,-83
+so_sigef,2602506,Brejinho,108,26,-82
+so_sigef,2608057,Jatobá,109,28,-81
+so_sigef,2611533,Quixaba,110,30,-80
+so_sigef,2612471,Santa Cruz da Baixa Verde,111,35,-76
+so_sigef,2603405,Calumbi,112,36,-76
+so_sigef,2603306,Calçado,113,40,-73
+so_sigef,2616183,Vertente do Lério,114,51,-63
+so_sigef,2608255,Jucati,115,52,-63
+so_sigef,2608404,Jurema,116,58,-58
+so_sigef,2614501,Surubim,117,107,-10
+so_sigef,2609105,Machados,118,57,-61
+so_sigef,2614006,Serrita,119,81,-38
+so_sigef,2604155,Casinhas,120,59,-61
+so_sigef,2603207,Caetés,121,64,-57
+so_sigef,2605202,Escada,122,179,57
+so_sigef,2616001,Venturosa,123,78,-45
+so_sigef,2601102,Araripina,124,83,-41
+so_sigef,2611903,Rio Formoso,125,171,46
+so_sigef,2600302,Agrestina,126,89,-37
+so_sigef,2604908,Cumaru,127,113,-14
+so_sigef,2604304,Cedro,128,66,-62
+so_sigef,2600104,Afogados da Ingazeira,129,90,-39
+so_sigef,2611804,Ribeirão,130,156,26
+so_sigef,2616100,Verdejante,131,94,-37
+so_sigef,2609907,Ouricuri,132,91,-41
+so_sigef,2612554,Santa Filomena,133,69,-64
+so_sigef,2616209,Vertentes,134,84,-50
+so_sigef,2612455,Santa Cruz,135,72,-63
+so_sigef,2600054,Abreu e Lima,136,123,-13
+so_sigef,2608453,Lagoa do Carro,137,75,-62
+so_sigef,2612802,Santa Terezinha,138,80,-58
+so_sigef,2602704,Buenos Aires,139,147,8
+so_sigef,2612307,Saloá,140,111,-29
+so_sigef,2603504,Camocim de São Félix,141,109,-32
+so_sigef,2607802,Itaquitinga,142,184,42
+so_sigef,2610301,Paranatama,143,88,-55
+so_sigef,2615607,Trindade,144,99,-45
+so_sigef,2610400,Parnamirim,145,119,-26
+so_sigef,2614303,Moreilândia,146,92,-54
+so_sigef,2612406,Sanharó,147,112,-35
+so_sigef,2604502,Chã Grande,148,95,-53
+so_sigef,2608750,Lagoa Grande,149,116,-33
+so_sigef,2608602,Lagoa do Ouro,150,101,-49
+so_sigef,2613206,São João,151,127,-24
+so_sigef,2608909,Limoeiro,152,134,-18
+so_sigef,2613909,Serra Talhada,153,120,-33
+so_sigef,2605707,Floresta,154,137,-17
+so_sigef,2604007,Carpina,155,135,-20
+so_sigef,2615102,Terezinha,156,106,-50
+so_sigef,2607406,Itacuruba,157,110,-47
+so_sigef,2610103,Palmeirina,158,114,-44
+so_sigef,2607307,Ipubi,159,122,-37
+so_sigef,2613800,São Vicente Férrer,160,117,-43
+so_sigef,2614808,Tacaratu,161,118,-43
+so_sigef,2608503,Lagoa de Itaenga,162,131,-31
+so_sigef,2611101,Petrolina,163,139,-24
+so_sigef,2602001,Bodocó,164,136,-28
+so_sigef,2605806,Frei Miguelinho,165,126,-39
+so_sigef,2601003,Angelim,166,128,-38
+so_sigef,2605152,Dormentes,167,129,-38
+so_sigef,2600203,Afrânio,168,138,-30
+so_sigef,2615201,Terra Nova,169,132,-37
+so_sigef,2606606,Ibimirim,170,146,-24
+so_sigef,2613503,São José do Belmonte,171,151,-20
+so_sigef,2614204,Sirinhaém,172,157,-15
+so_sigef,2605301,Exu,173,162,-11
+so_sigef,2609006,Macaparana,174,165,-9
+so_sigef,2605509,Ferreiros,175,154,-21
+so_sigef,2601300,Barra de Guabiraba,176,159,-17
+so_sigef,2607752,Itapissuma,177,174,-3
+so_sigef,2606309,Granito,178,163,-15
+so_sigef,2601052,Araçoiaba,179,167,-12
+so_sigef,2607000,Inajá,180,176,-4
+so_sigef,2604403,Chã de Alegria,181,172,-9
+so_sigef,2611002,Petrolândia,182,181,-1
+so_sigef,2616506,Xexéu,183,177,-6
+so_sigef,2607950,Jaqueira,184,183,-1
+so_sigef,2604809,Cortês,185,185,0
+so_datajud,2603454,Camaragibe,1,6,5
+so_datajud,2609204,Maraial,2,2,0
+so_datajud,2600807,Altinho,3,30,27
+so_datajud,2603009,Cabrobó,4,11,7
+so_datajud,2610202,Panelas,5,17,12
+so_datajud,2608107,João Alfredo,6,14,8
+so_datajud,2606101,Glória do Goitá,7,18,11
+so_datajud,2609154,Manari,8,85,77
+so_datajud,2609303,Mirandiba,9,26,17
+so_datajud,2608800,Lajedo,10,37,27
+so_datajud,2613008,São Bento do Una,11,12,1
+so_datajud,2609808,Orocó,12,60,48
+so_datajud,2610509,Passira,13,5,-8
+so_datajud,2604205,Catende,14,13,-1
+so_datajud,2612505,Santa Cruz do Capibaribe,15,45,30
+so_datajud,2601706,Belo Jardim,16,22,6
+so_datajud,2612208,Salgueiro,17,24,7
+so_datajud,2603926,Carnaubeira da Penha,18,93,75
+so_datajud,2602605,Brejo da Madre de Deus,19,15,-4
+so_datajud,2605103,Custódia,20,23,3
+so_datajud,2611705,Riacho das Almas,21,94,73
+so_datajud,2615300,Timbaúba,22,10,-12
+so_datajud,2612000,Sairé,23,40,17
+so_datajud,2611200,Poção,24,97,73
+so_datajud,2615003,Taquaritinga do Norte,25,36,11
+so_datajud,2612604,Santa Maria da Boa Vista,26,48,22
+so_datajud,2606705,Ibirajuba,27,98,71
+so_datajud,2611309,Pombos,28,29,1
+so_datajud,2613107,São Caitano,29,28,-1
+so_datajud,2608008,Jataúba,30,99,69
+so_datajud,2601508,Belém de Maria,31,100,69
+so_datajud,2604700,Correntes,32,19,-13
+so_datajud,2602100,Bom Conselho,33,50,17
+so_datajud,2602803,Buíque,34,25,-9
+so_datajud,2606002,Garanhuns,35,34,-1
+so_datajud,2613602,São José do Egito,36,35,-1
+so_datajud,2613305,São Joaquim do Monte,37,58,21
+so_datajud,2601904,Bezerros,38,49,11
+so_datajud,2603702,Canhotinho,39,33,-6
+so_datajud,2606903,Iguaracy,40,103,63
+so_datajud,2601805,Betânia,41,105,64
+so_datajud,2602407,Brejão,42,107,65
+so_datajud,2614709,Tacaimbó,43,68,25
+so_datajud,2600500,Águas Belas,44,81,37
+so_datajud,2607653,Itambé,45,57,12
+so_datajud,2611507,Quipapá,46,27,-19
+so_datajud,2614105,Sertânia,47,42,-5
+so_datajud,2613404,São José da Coroa Grande,48,3,-45
+so_datajud,2615805,Tupanatinga,49,109,60
+so_datajud,2600609,Alagoinha,50,73,23
+so_datajud,2610905,Pesqueira,51,71,20
+so_datajud,2605608,Flores,52,59,7
+so_datajud,2606408,Gravatá,53,9,-44
+so_datajud,2604106,Caruaru,54,43,-11
+so_datajud,2607109,Ingazeira,55,111,56
+so_datajud,2609402,Moreno,56,53,-3
+so_datajud,2605459,Fernando de Noronha,57,1,-56
+so_datajud,2607901,Jaboatão dos Guararapes,58,65,7
+so_datajud,2606507,Iati,59,80,21
+so_datajud,2602902,Cabo de Santo Agostinho,60,7,-53
+so_datajud,2601201,Arcoverde,61,21,-40
+so_datajud,2607505,Itaíba,62,108,46
+so_datajud,2610004,Palmares,63,46,-17
+so_datajud,2600708,Aliança,64,54,-10
+so_datajud,2610806,Pedra,65,96,31
+so_datajud,2607208,Ipojuca,66,16,-50
+so_datajud,2613701,São Lourenço da Mata,67,31,-36
+so_datajud,2611408,Primavera,68,124,56
+so_datajud,2601409,Barreiros,69,52,-17
+so_datajud,2602209,Bom Jardim,70,38,-32
+so_datajud,2604601,Condado,71,72,1
+so_datajud,2603801,Capoeiras,72,104,32
+so_datajud,2609709,Orobó,73,79,6
+so_datajud,2603900,Carnaíba,74,92,18
+so_datajud,2615508,Tracunhaém,75,39,-36
+so_datajud,2610608,Paudalho,76,83,7
+so_datajud,2600906,Amaraji,77,32,-45
+so_datajud,2600401,Água Preta,78,62,-16
+so_datajud,2612109,Salgadinho,79,130,51
+so_datajud,2603108,Cachoeirinha,80,64,-16
+so_datajud,2608701,Lagoa dos Gatos,81,95,14
+so_datajud,2603603,Camutanga,82,135,53
+so_datajud,2616407,Vitória de Santo Antão,83,91,8
+so_datajud,2616308,Vicência,84,76,-8
+so_datajud,2607604,Ilha de Itamaracá,85,4,-81
+so_datajud,2614857,Tamandaré,86,8,-78
+so_datajud,2612901,São Benedito do Sul,87,138,51
+so_datajud,2609501,Nazaré da Mata,88,78,-10
+so_datajud,2606200,Goiana,89,90,1
+so_datajud,2606804,Igarassu,90,47,-43
+so_datajud,2615409,Toritama,91,20,-71
+so_datajud,2602308,Bonito,92,66,-26
+so_datajud,2609600,Olinda,93,51,-42
+so_datajud,2605905,Gameleira,94,127,33
+so_datajud,2605004,Cupira,95,55,-40
+so_datajud,2615904,Tuparetama,96,114,18
+so_datajud,2610707,Paulista,97,70,-27
+so_datajud,2608206,Joaquim Nabuco,98,146,48
+so_datajud,2605400,Feira Nova,99,44,-55
+so_datajud,2608305,Jupi,100,63,-37
+so_datajud,2611606,Recife,101,86,-15
+so_datajud,2615706,Triunfo,102,89,-13
+so_datajud,2614600,Tabira,103,101,-2
+so_datajud,2607703,Itapetim,104,106,2
+so_datajud,2601607,Belém do São Francisco,105,88,-17
+so_datajud,2612703,Santa Maria do Cambucá,106,75,-31
+so_datajud,2614402,Solidão,107,147,40
+so_datajud,2602506,Brejinho,108,148,40
+so_datajud,2608057,Jatobá,109,149,40
+so_datajud,2611533,Quixaba,110,150,40
+so_datajud,2612471,Santa Cruz da Baixa Verde,111,151,40
+so_datajud,2603405,Calumbi,112,152,40
+so_datajud,2603306,Calçado,113,153,40
+so_datajud,2616183,Vertente do Lério,114,154,40
+so_datajud,2608255,Jucati,115,155,40
+so_datajud,2608404,Jurema,116,144,28
+so_datajud,2614501,Surubim,117,41,-76
+so_datajud,2609105,Machados,118,156,38
+so_datajud,2614006,Serrita,119,110,-9
+so_datajud,2604155,Casinhas,120,157,37
+so_datajud,2603207,Caetés,121,143,22
+so_datajud,2605202,Escada,122,84,-38
+so_datajud,2616001,Venturosa,123,131,8
+so_datajud,2601102,Araripina,124,121,-3
+so_datajud,2611903,Rio Formoso,125,56,-69
+so_datajud,2600302,Agrestina,126,116,-10
+so_datajud,2604908,Cumaru,127,67,-60
+so_datajud,2604304,Cedro,128,159,31
+so_datajud,2600104,Afogados da Ingazeira,129,122,-7
+so_datajud,2611804,Ribeirão,130,74,-56
+so_datajud,2616100,Verdejante,131,117,-14
+so_datajud,2609907,Ouricuri,132,126,-6
+so_datajud,2612554,Santa Filomena,133,160,27
+so_datajud,2616209,Vertentes,134,139,5
+so_datajud,2612455,Santa Cruz,135,161,26
+so_datajud,2600054,Abreu e Lima,136,69,-67
+so_datajud,2608453,Lagoa do Carro,137,162,25
+so_datajud,2612802,Santa Terezinha,138,163,25
+so_datajud,2602704,Buenos Aires,139,167,28
+so_datajud,2612307,Saloá,140,113,-27
+so_datajud,2603504,Camocim de São Félix,141,118,-23
+so_datajud,2607802,Itaquitinga,142,141,-1
+so_datajud,2610301,Paranatama,143,164,21
+so_datajud,2615607,Trindade,144,142,-2
+so_datajud,2610400,Parnamirim,145,112,-33
+so_datajud,2614303,Moreilândia,146,165,19
+so_datajud,2612406,Sanharó,147,129,-18
+so_datajud,2604502,Chã Grande,148,166,18
+so_datajud,2608750,Lagoa Grande,149,125,-24
+so_datajud,2608602,Lagoa do Ouro,150,168,18
+so_datajud,2613206,São João,151,115,-36
+so_datajud,2608909,Limoeiro,152,87,-65
+so_datajud,2613909,Serra Talhada,153,134,-19
+so_datajud,2605707,Floresta,154,82,-72
+so_datajud,2604007,Carpina,155,102,-53
+so_datajud,2615102,Terezinha,156,169,13
+so_datajud,2607406,Itacuruba,157,170,13
+so_datajud,2610103,Palmeirina,158,171,13
+so_datajud,2607307,Ipubi,159,158,-1
+so_datajud,2613800,São Vicente Férrer,160,172,12
+so_datajud,2614808,Tacaratu,161,173,12
+so_datajud,2608503,Lagoa de Itaenga,162,132,-30
+so_datajud,2611101,Petrolina,163,123,-40
+so_datajud,2602001,Bodocó,164,137,-27
+so_datajud,2605806,Frei Miguelinho,165,174,9
+so_datajud,2601003,Angelim,166,175,9
+so_datajud,2605152,Dormentes,167,176,9
+so_datajud,2600203,Afrânio,168,140,-28
+so_datajud,2615201,Terra Nova,169,177,8
+so_datajud,2606606,Ibimirim,170,128,-42
+so_datajud,2613503,São José do Belmonte,171,145,-26
+so_datajud,2614204,Sirinhaém,172,136,-36
+so_datajud,2605301,Exu,173,133,-40
+so_datajud,2609006,Macaparana,174,120,-54
+so_datajud,2605509,Ferreiros,175,178,3
+so_datajud,2601300,Barra de Guabiraba,176,179,3
+so_datajud,2607752,Itapissuma,177,77,-100
+so_datajud,2606309,Granito,178,180,2
+so_datajud,2601052,Araçoiaba,179,181,2
+so_datajud,2607000,Inajá,180,119,-61
+so_datajud,2604403,Chã de Alegria,181,183,2
+so_datajud,2611002,Petrolândia,182,61,-121
+so_datajud,2616506,Xexéu,183,184,1
+so_datajud,2607950,Jaqueira,184,185,1
+so_datajud,2604809,Cortês,185,182,-3
+igualitario,2603454,Camaragibe,1,2,1
+igualitario,2609204,Maraial,2,1,-1
+igualitario,2600807,Altinho,3,6,3
+igualitario,2603009,Cabrobó,4,4,0
+igualitario,2610202,Panelas,5,5,0
+igualitario,2608107,João Alfredo,6,7,1
+igualitario,2606101,Glória do Goitá,7,8,1
+igualitario,2609154,Manari,8,14,6
+igualitario,2609303,Mirandiba,9,10,1
+igualitario,2608800,Lajedo,10,13,3
+igualitario,2613008,São Bento do Una,11,9,-2
+igualitario,2609808,Orocó,12,15,3
+igualitario,2610509,Passira,13,3,-10
+igualitario,2604205,Catende,14,12,-2
+igualitario,2612505,Santa Cruz do Capibaribe,15,16,1
+igualitario,2601706,Belo Jardim,16,17,1
+igualitario,2612208,Salgueiro,17,19,2
+igualitario,2603926,Carnaubeira da Penha,18,22,4
+igualitario,2602605,Brejo da Madre de Deus,19,18,-1
+igualitario,2605103,Custódia,20,21,1
+igualitario,2611705,Riacho das Almas,21,26,5
+igualitario,2615300,Timbaúba,22,20,-2
+igualitario,2612000,Sairé,23,23,0
+igualitario,2611200,Poção,24,29,5
+igualitario,2615003,Taquaritinga do Norte,25,25,0
+igualitario,2612604,Santa Maria da Boa Vista,26,28,2
+igualitario,2606705,Ibirajuba,27,32,5
+igualitario,2611309,Pombos,28,24,-4
+igualitario,2613107,São Caitano,29,27,-2
+igualitario,2608008,Jataúba,30,33,3
+igualitario,2601508,Belém de Maria,31,34,3
+igualitario,2604700,Correntes,32,30,-2
+igualitario,2602100,Bom Conselho,33,37,4
+igualitario,2602803,Buíque,34,35,1
+igualitario,2606002,Garanhuns,35,38,3
+igualitario,2613602,São José do Egito,36,31,-5
+igualitario,2613305,São Joaquim do Monte,37,39,2
+igualitario,2601904,Bezerros,38,41,3
+igualitario,2603702,Canhotinho,39,40,1
+igualitario,2606903,Iguaracy,40,42,2
+igualitario,2601805,Betânia,41,43,2
+igualitario,2602407,Brejão,42,49,7
+igualitario,2614709,Tacaimbó,43,48,5
+igualitario,2600500,Águas Belas,44,44,0
+igualitario,2607653,Itambé,45,47,2
+igualitario,2611507,Quipapá,46,45,-1
+igualitario,2614105,Sertânia,47,46,-1
+igualitario,2613404,São José da Coroa Grande,48,36,-12
+igualitario,2615805,Tupanatinga,49,53,4
+igualitario,2600609,Alagoinha,50,51,1
+igualitario,2610905,Pesqueira,51,55,4
+igualitario,2605608,Flores,52,50,-2
+igualitario,2606408,Gravatá,53,52,-1
+igualitario,2604106,Caruaru,54,54,0
+igualitario,2607109,Ingazeira,55,56,1
+igualitario,2609402,Moreno,56,57,1
+igualitario,2605459,Fernando de Noronha,57,11,-46
+igualitario,2607901,Jaboatão dos Guararapes,58,61,3
+igualitario,2606507,Iati,59,60,1
+igualitario,2602902,Cabo de Santo Agostinho,60,58,-2
+igualitario,2601201,Arcoverde,61,59,-2
+igualitario,2607505,Itaíba,62,67,5
+igualitario,2610004,Palmares,63,63,0
+igualitario,2600708,Aliança,64,68,4
+igualitario,2610806,Pedra,65,66,1
+igualitario,2607208,Ipojuca,66,62,-4
+igualitario,2613701,São Lourenço da Mata,67,65,-2
+igualitario,2611408,Primavera,68,74,6
+igualitario,2601409,Barreiros,69,71,2
+igualitario,2602209,Bom Jardim,70,64,-6
+igualitario,2604601,Condado,71,73,2
+igualitario,2603801,Capoeiras,72,69,-3
+igualitario,2609709,Orobó,73,70,-3
+igualitario,2603900,Carnaíba,74,72,-2
+igualitario,2615508,Tracunhaém,75,75,0
+igualitario,2610608,Paudalho,76,78,2
+igualitario,2600906,Amaraji,77,76,-1
+igualitario,2600401,Água Preta,78,80,2
+igualitario,2612109,Salgadinho,79,81,2
+igualitario,2603108,Cachoeirinha,80,79,-1
+igualitario,2608701,Lagoa dos Gatos,81,82,1
+igualitario,2603603,Camutanga,82,83,1
+igualitario,2616407,Vitória de Santo Antão,83,86,3
+igualitario,2616308,Vicência,84,85,1
+igualitario,2607604,Ilha de Itamaracá,85,77,-8
+igualitario,2614857,Tamandaré,86,84,-2
+igualitario,2612901,São Benedito do Sul,87,88,1
+igualitario,2609501,Nazaré da Mata,88,89,1
+igualitario,2606200,Goiana,89,97,8
+igualitario,2606804,Igarassu,90,93,3
+igualitario,2615409,Toritama,91,87,-4
+igualitario,2602308,Bonito,92,92,0
+igualitario,2609600,Olinda,93,90,-3
+igualitario,2605905,Gameleira,94,105,11
+igualitario,2605004,Cupira,95,91,-4
+igualitario,2615904,Tuparetama,96,99,3
+igualitario,2610707,Paulista,97,94,-3
+igualitario,2608206,Joaquim Nabuco,98,107,9
+igualitario,2605400,Feira Nova,99,95,-4
+igualitario,2608305,Jupi,100,96,-4
+igualitario,2611606,Recife,101,98,-3
+igualitario,2615706,Triunfo,102,100,-2
+igualitario,2614600,Tabira,103,101,-2
+igualitario,2607703,Itapetim,104,102,-2
+igualitario,2601607,Belém do São Francisco,105,104,-1
+igualitario,2612703,Santa Maria do Cambucá,106,103,-3
+igualitario,2614402,Solidão,107,108,1
+igualitario,2602506,Brejinho,108,109,1
+igualitario,2608057,Jatobá,109,110,1
+igualitario,2611533,Quixaba,110,111,1
+igualitario,2612471,Santa Cruz da Baixa Verde,111,112,1
+igualitario,2603405,Calumbi,112,113,1
+igualitario,2603306,Calçado,113,114,1
+igualitario,2616183,Vertente do Lério,114,116,2
+igualitario,2608255,Jucati,115,118,3
+igualitario,2608404,Jurema,116,119,3
+igualitario,2614501,Surubim,117,106,-11
+igualitario,2609105,Machados,118,120,2
+igualitario,2614006,Serrita,119,115,-4
+igualitario,2604155,Casinhas,120,128,8
+igualitario,2603207,Caetés,121,125,4
+igualitario,2605202,Escada,122,136,14
+igualitario,2616001,Venturosa,123,124,1
+igualitario,2601102,Araripina,124,121,-3
+igualitario,2611903,Rio Formoso,125,126,1
+igualitario,2600302,Agrestina,126,123,-3
+igualitario,2604908,Cumaru,127,117,-10
+igualitario,2604304,Cedro,128,132,4
+igualitario,2600104,Afogados da Ingazeira,129,127,-2
+igualitario,2611804,Ribeirão,130,130,0
+igualitario,2616100,Verdejante,131,129,-2
+igualitario,2609907,Ouricuri,132,131,-1
+igualitario,2612554,Santa Filomena,133,135,2
+igualitario,2616209,Vertentes,134,133,-1
+igualitario,2612455,Santa Cruz,135,138,3
+igualitario,2600054,Abreu e Lima,136,122,-14
+igualitario,2608453,Lagoa do Carro,137,140,3
+igualitario,2612802,Santa Terezinha,138,141,3
+igualitario,2602704,Buenos Aires,139,153,14
+igualitario,2612307,Saloá,140,134,-6
+igualitario,2603504,Camocim de São Félix,141,137,-4
+igualitario,2607802,Itaquitinga,142,166,24
+igualitario,2610301,Paranatama,143,148,5
+igualitario,2615607,Trindade,144,145,1
+igualitario,2610400,Parnamirim,145,139,-6
+igualitario,2614303,Moreilândia,146,150,4
+igualitario,2612406,Sanharó,147,143,-4
+igualitario,2604502,Chã Grande,148,152,4
+igualitario,2608750,Lagoa Grande,149,144,-5
+igualitario,2608602,Lagoa do Ouro,150,154,4
+igualitario,2613206,São João,151,147,-4
+igualitario,2608909,Limoeiro,152,142,-10
+igualitario,2613909,Serra Talhada,153,151,-2
+igualitario,2605707,Floresta,154,146,-8
+igualitario,2604007,Carpina,155,149,-6
+igualitario,2615102,Terezinha,156,156,0
+igualitario,2607406,Itacuruba,157,157,0
+igualitario,2610103,Palmeirina,158,160,2
+igualitario,2607307,Ipubi,159,159,0
+igualitario,2613800,São Vicente Férrer,160,162,2
+igualitario,2614808,Tacaratu,161,163,2
+igualitario,2608503,Lagoa de Itaenga,162,155,-7
+igualitario,2611101,Petrolina,163,158,-5
+igualitario,2602001,Bodocó,164,161,-3
+igualitario,2605806,Frei Miguelinho,165,164,-1
+igualitario,2601003,Angelim,166,167,1
+igualitario,2605152,Dormentes,167,168,1
+igualitario,2600203,Afrânio,168,165,-3
+igualitario,2615201,Terra Nova,169,170,1
+igualitario,2606606,Ibimirim,170,169,-1
+igualitario,2613503,São José do Belmonte,171,172,1
+igualitario,2614204,Sirinhaém,172,171,-1
+igualitario,2605301,Exu,173,174,1
+igualitario,2609006,Macaparana,174,173,-1
+igualitario,2605509,Ferreiros,175,176,1
+igualitario,2601300,Barra de Guabiraba,176,177,1
+igualitario,2607752,Itapissuma,177,175,-2
+igualitario,2606309,Granito,178,178,0
+igualitario,2601052,Araçoiaba,179,180,1
+igualitario,2607000,Inajá,180,179,-1
+igualitario,2604403,Chã de Alegria,181,181,0
+igualitario,2611002,Petrolândia,182,182,0
+igualitario,2616506,Xexéu,183,183,0
+igualitario,2607950,Jaqueira,184,184,0
+igualitario,2604809,Cortês,185,185,0
+sem_datajud,2603454,Camaragibe,1,2,1
+sem_datajud,2609204,Maraial,2,48,46
+sem_datajud,2600807,Altinho,3,3,0
+sem_datajud,2603009,Cabrobó,4,9,5
+sem_datajud,2610202,Panelas,5,5,0
+sem_datajud,2608107,João Alfredo,6,11,5
+sem_datajud,2606101,Glória do Goitá,7,10,3
+sem_datajud,2609154,Manari,8,1,-7
+sem_datajud,2609303,Mirandiba,9,8,-1
+sem_datajud,2608800,Lajedo,10,6,-4
+sem_datajud,2613008,São Bento do Una,11,16,5
+sem_datajud,2609808,Orocó,12,4,-8
+sem_datajud,2610509,Passira,13,43,30
+sem_datajud,2604205,Catende,14,19,5
+sem_datajud,2612505,Santa Cruz do Capibaribe,15,13,-2
+sem_datajud,2601706,Belo Jardim,16,20,4
+sem_datajud,2612208,Salgueiro,17,21,4
+sem_datajud,2603926,Carnaubeira da Penha,18,7,-11
+sem_datajud,2602605,Brejo da Madre de Deus,19,22,3
+sem_datajud,2605103,Custódia,20,25,5
+sem_datajud,2611705,Riacho das Almas,21,12,-9
+sem_datajud,2615300,Timbaúba,22,33,11
+sem_datajud,2612000,Sairé,23,23,0
+sem_datajud,2611200,Poção,24,14,-10
+sem_datajud,2615003,Taquaritinga do Norte,25,27,2
+sem_datajud,2612604,Santa Maria da Boa Vista,26,24,-2
+sem_datajud,2606705,Ibirajuba,27,15,-12
+sem_datajud,2611309,Pombos,28,28,0
+sem_datajud,2613107,São Caitano,29,31,2
+sem_datajud,2608008,Jataúba,30,17,-13
+sem_datajud,2601508,Belém de Maria,31,18,-13
+sem_datajud,2604700,Correntes,32,39,7
+sem_datajud,2602100,Bom Conselho,33,30,-3
+sem_datajud,2602803,Buíque,34,40,6
+sem_datajud,2606002,Garanhuns,35,38,3
+sem_datajud,2613602,São José do Egito,36,35,-1
+sem_datajud,2613305,São Joaquim do Monte,37,34,-3
+sem_datajud,2601904,Bezerros,38,37,-1
+sem_datajud,2603702,Canhotinho,39,44,5
+sem_datajud,2606903,Iguaracy,40,26,-14
+sem_datajud,2601805,Betânia,41,29,-12
+sem_datajud,2602407,Brejão,42,32,-10
+sem_datajud,2614709,Tacaimbó,43,42,-1
+sem_datajud,2600500,Águas Belas,44,36,-8
+sem_datajud,2607653,Itambé,45,45,0
+sem_datajud,2611507,Quipapá,46,52,6
+sem_datajud,2614105,Sertânia,47,49,2
+sem_datajud,2613404,São José da Coroa Grande,48,65,17
+sem_datajud,2615805,Tupanatinga,49,41,-8
+sem_datajud,2600609,Alagoinha,50,46,-4
+sem_datajud,2610905,Pesqueira,51,51,0
+sem_datajud,2605608,Flores,52,50,-2
+sem_datajud,2606408,Gravatá,53,59,6
+sem_datajud,2604106,Caruaru,54,53,-1
+sem_datajud,2607109,Ingazeira,55,47,-8
+sem_datajud,2609402,Moreno,56,55,-1
+sem_datajud,2605459,Fernando de Noronha,57,89,32
+sem_datajud,2607901,Jaboatão dos Guararapes,58,58,0
+sem_datajud,2606507,Iati,59,54,-5
+sem_datajud,2602902,Cabo de Santo Agostinho,60,73,13
+sem_datajud,2601201,Arcoverde,61,68,7
+sem_datajud,2607505,Itaíba,62,56,-6
+sem_datajud,2610004,Palmares,63,64,1
+sem_datajud,2600708,Aliança,64,66,2
+sem_datajud,2610806,Pedra,65,57,-8
+sem_datajud,2607208,Ipojuca,66,74,8
+sem_datajud,2613701,São Lourenço da Mata,67,72,5
+sem_datajud,2611408,Primavera,68,61,-7
+sem_datajud,2601409,Barreiros,69,70,1
+sem_datajud,2602209,Bom Jardim,70,67,-3
+sem_datajud,2604601,Condado,71,71,0
+sem_datajud,2603801,Capoeiras,72,60,-12
+sem_datajud,2609709,Orobó,73,62,-11
+sem_datajud,2603900,Carnaíba,74,63,-11
+sem_datajud,2615508,Tracunhaém,75,79,4
+sem_datajud,2610608,Paudalho,76,75,-1
+sem_datajud,2600906,Amaraji,77,81,4
+sem_datajud,2600401,Água Preta,78,80,2
+sem_datajud,2612109,Salgadinho,79,69,-10
+sem_datajud,2603108,Cachoeirinha,80,78,-2
+sem_datajud,2608701,Lagoa dos Gatos,81,76,-5
+sem_datajud,2603603,Camutanga,82,77,-5
+sem_datajud,2616407,Vitória de Santo Antão,83,83,0
+sem_datajud,2616308,Vicência,84,84,0
+sem_datajud,2607604,Ilha de Itamaracá,85,99,14
+sem_datajud,2614857,Tamandaré,86,86,0
+sem_datajud,2612901,São Benedito do Sul,87,82,-5
+sem_datajud,2609501,Nazaré da Mata,88,85,-3
+sem_datajud,2606200,Goiana,89,100,11
+sem_datajud,2606804,Igarassu,90,112,22
+sem_datajud,2615409,Toritama,91,89,-2
+sem_datajud,2602308,Bonito,92,87,-5
+sem_datajud,2609600,Olinda,93,89,-4
+sem_datajud,2605905,Gameleira,94,105,11
+sem_datajud,2605004,Cupira,95,98,3
+sem_datajud,2615904,Tuparetama,96,92,-4
+sem_datajud,2610707,Paulista,97,96,-1
+sem_datajud,2608206,Joaquim Nabuco,98,88,-10
+sem_datajud,2605400,Feira Nova,99,116,17
+sem_datajud,2608305,Jupi,100,110,10
+sem_datajud,2611606,Recife,101,103,2
+sem_datajud,2615706,Triunfo,102,111,9
+sem_datajud,2614600,Tabira,103,108,5
+sem_datajud,2607703,Itapetim,104,109,5
+sem_datajud,2601607,Belém do São Francisco,105,119,14
+sem_datajud,2612703,Santa Maria do Cambucá,106,121,15
+sem_datajud,2614402,Solidão,107,93,-14
+sem_datajud,2602506,Brejinho,108,94,-14
+sem_datajud,2608057,Jatobá,109,95,-14
+sem_datajud,2611533,Quixaba,110,97,-13
+sem_datajud,2612471,Santa Cruz da Baixa Verde,111,101,-10
+sem_datajud,2603405,Calumbi,112,102,-10
+sem_datajud,2603306,Calçado,113,104,-9
+sem_datajud,2616183,Vertente do Lério,114,106,-8
+sem_datajud,2608255,Jucati,115,107,-8
+sem_datajud,2608404,Jurema,116,114,-2
+sem_datajud,2614501,Surubim,117,150,33
+sem_datajud,2609105,Machados,118,113,-5
+sem_datajud,2614006,Serrita,119,128,9
+sem_datajud,2604155,Casinhas,120,115,-5
+sem_datajud,2603207,Caetés,121,117,-4
+sem_datajud,2605202,Escada,122,160,38
+sem_datajud,2616001,Venturosa,123,125,2
+sem_datajud,2601102,Araripina,124,127,3
+sem_datajud,2611903,Rio Formoso,125,162,37
+sem_datajud,2600302,Agrestina,126,132,6
+sem_datajud,2604908,Cumaru,127,149,22
+sem_datajud,2604304,Cedro,128,118,-10
+sem_datajud,2600104,Afogados da Ingazeira,129,131,2
+sem_datajud,2611804,Ribeirão,130,157,27
+sem_datajud,2616100,Verdejante,131,137,6
+sem_datajud,2609907,Ouricuri,132,134,2
+sem_datajud,2612554,Santa Filomena,133,120,-13
+sem_datajud,2616209,Vertentes,134,126,-8
+sem_datajud,2612455,Santa Cruz,135,122,-13
+sem_datajud,2600054,Abreu e Lima,136,156,20
+sem_datajud,2608453,Lagoa do Carro,137,123,-14
+sem_datajud,2612802,Santa Terezinha,138,124,-14
+sem_datajud,2602704,Buenos Aires,139,135,-4
+sem_datajud,2612307,Saloá,140,144,4
+sem_datajud,2603504,Camocim de São Félix,141,143,2
+sem_datajud,2607802,Itaquitinga,142,166,24
+sem_datajud,2610301,Paranatama,143,129,-14
+sem_datajud,2615607,Trindade,144,138,-6
+sem_datajud,2610400,Parnamirim,145,152,7
+sem_datajud,2614303,Moreilândia,146,130,-16
+sem_datajud,2612406,Sanharó,147,142,-5
+sem_datajud,2604502,Chã Grande,148,133,-15
+sem_datajud,2608750,Lagoa Grande,149,148,-1
+sem_datajud,2608602,Lagoa do Ouro,150,136,-14
+sem_datajud,2613206,São João,151,158,7
+sem_datajud,2608909,Limoeiro,152,165,13
+sem_datajud,2613909,Serra Talhada,153,151,-2
+sem_datajud,2605707,Floresta,154,169,15
+sem_datajud,2604007,Carpina,155,164,9
+sem_datajud,2615102,Terezinha,156,139,-17
+sem_datajud,2607406,Itacuruba,157,140,-17
+sem_datajud,2610103,Palmeirina,158,141,-17
+sem_datajud,2607307,Ipubi,159,147,-12
+sem_datajud,2613800,São Vicente Férrer,160,145,-15
+sem_datajud,2614808,Tacaratu,161,146,-15
+sem_datajud,2608503,Lagoa de Itaenga,162,161,-1
+sem_datajud,2611101,Petrolina,163,168,5
+sem_datajud,2602001,Bodocó,164,163,-1
+sem_datajud,2605806,Frei Miguelinho,165,153,-12
+sem_datajud,2601003,Angelim,166,154,-12
+sem_datajud,2605152,Dormentes,167,155,-12
+sem_datajud,2600203,Afrânio,168,167,-1
+sem_datajud,2615201,Terra Nova,169,159,-10
+sem_datajud,2606606,Ibimirim,170,170,0
+sem_datajud,2613503,São José do Belmonte,171,171,0
+sem_datajud,2614204,Sirinhaém,172,173,1
+sem_datajud,2605301,Exu,173,176,3
+sem_datajud,2609006,Macaparana,174,177,3
+sem_datajud,2605509,Ferreiros,175,172,-3
+sem_datajud,2601300,Barra de Guabiraba,176,174,-2
+sem_datajud,2607752,Itapissuma,177,180,3
+sem_datajud,2606309,Granito,178,175,-3
+sem_datajud,2601052,Araçoiaba,179,178,-1
+sem_datajud,2607000,Inajá,180,181,1
+sem_datajud,2604403,Chã de Alegria,181,179,-2
+sem_datajud,2611002,Petrolândia,182,183,1
+sem_datajud,2616506,Xexéu,183,182,-1
+sem_datajud,2607950,Jaqueira,184,184,0
+sem_datajud,2604809,Cortês,185,185,0
+sem_sipra,2603454,Camaragibe,1,7,6
+sem_sipra,2609204,Maraial,2,18,16
+sem_sipra,2600807,Altinho,3,15,12
+sem_sipra,2603009,Cabrobó,4,21,17
+sem_sipra,2610202,Panelas,5,25,20
+sem_sipra,2608107,João Alfredo,6,30,24
+sem_sipra,2606101,Glória do Goitá,7,33,26
+sem_sipra,2609154,Manari,8,31,23
+sem_sipra,2609303,Mirandiba,9,36,27
+sem_sipra,2608800,Lajedo,10,38,28
+sem_sipra,2613008,São Bento do Una,11,42,31
+sem_sipra,2609808,Orocó,12,40,28
+sem_sipra,2610509,Passira,13,52,39
+sem_sipra,2604205,Catende,14,47,33
+sem_sipra,2612505,Santa Cruz do Capibaribe,15,53,38
+sem_sipra,2601706,Belo Jardim,16,59,43
+sem_sipra,2612208,Salgueiro,17,63,46
+sem_sipra,2603926,Carnaubeira da Penha,18,66,48
+sem_sipra,2602605,Brejo da Madre de Deus,19,32,13
+sem_sipra,2605103,Custódia,20,75,55
+sem_sipra,2611705,Riacho das Almas,21,74,53
+sem_sipra,2615300,Timbaúba,22,81,59
+sem_sipra,2612000,Sairé,23,85,62
+sem_sipra,2611200,Poção,24,84,60
+sem_sipra,2615003,Taquaritinga do Norte,25,95,70
+sem_sipra,2612604,Santa Maria da Boa Vista,26,94,68
+sem_sipra,2606705,Ibirajuba,27,92,65
+sem_sipra,2611309,Pombos,28,45,17
+sem_sipra,2613107,São Caitano,29,100,71
+sem_sipra,2608008,Jataúba,30,97,67
+sem_sipra,2601508,Belém de Maria,31,99,68
+sem_sipra,2604700,Correntes,32,111,79
+sem_sipra,2602100,Bom Conselho,33,110,77
+sem_sipra,2602803,Buíque,34,120,86
+sem_sipra,2606002,Garanhuns,35,121,86
+sem_sipra,2613602,São José do Egito,36,22,-14
+sem_sipra,2613305,São Joaquim do Monte,37,122,85
+sem_sipra,2601904,Bezerros,38,128,90
+sem_sipra,2603702,Canhotinho,39,130,91
+sem_sipra,2606903,Iguaracy,40,88,48
+sem_sipra,2601805,Betânia,41,131,90
+sem_sipra,2602407,Brejão,42,134,92
+sem_sipra,2614709,Tacaimbó,43,138,95
+sem_sipra,2600500,Águas Belas,44,80,36
+sem_sipra,2607653,Itambé,45,139,94
+sem_sipra,2611507,Quipapá,46,140,94
+sem_sipra,2614105,Sertânia,47,129,82
+sem_sipra,2613404,São José da Coroa Grande,48,104,56
+sem_sipra,2615805,Tupanatinga,49,145,96
+sem_sipra,2600609,Alagoinha,50,57,7
+sem_sipra,2610905,Pesqueira,51,117,66
+sem_sipra,2605608,Flores,52,43,-9
+sem_sipra,2606408,Gravatá,53,114,61
+sem_sipra,2604106,Caruaru,54,41,-13
+sem_sipra,2607109,Ingazeira,55,76,21
+sem_sipra,2609402,Moreno,56,150,94
+sem_sipra,2605459,Fernando de Noronha,57,1,-56
+sem_sipra,2607901,Jaboatão dos Guararapes,58,156,98
+sem_sipra,2606507,Iati,59,98,39
+sem_sipra,2602902,Cabo de Santo Agostinho,60,142,82
+sem_sipra,2601201,Arcoverde,61,146,85
+sem_sipra,2607505,Itaíba,62,119,57
+sem_sipra,2610004,Palmares,63,135,72
+sem_sipra,2600708,Aliança,64,165,101
+sem_sipra,2610806,Pedra,65,90,25
+sem_sipra,2607208,Ipojuca,66,151,85
+sem_sipra,2613701,São Lourenço da Mata,67,149,82
+sem_sipra,2611408,Primavera,68,174,106
+sem_sipra,2601409,Barreiros,69,157,88
+sem_sipra,2602209,Bom Jardim,70,14,-56
+sem_sipra,2604601,Condado,71,175,104
+sem_sipra,2603801,Capoeiras,72,23,-49
+sem_sipra,2609709,Orobó,73,27,-46
+sem_sipra,2603900,Carnaíba,74,35,-39
+sem_sipra,2615508,Tracunhaém,75,169,94
+sem_sipra,2610608,Paudalho,76,161,85
+sem_sipra,2600906,Amaraji,77,166,89
+sem_sipra,2600401,Água Preta,78,158,80
+sem_sipra,2612109,Salgadinho,79,69,-10
+sem_sipra,2603108,Cachoeirinha,80,72,-8
+sem_sipra,2608701,Lagoa dos Gatos,81,78,-3
+sem_sipra,2603603,Camutanga,82,168,86
+sem_sipra,2616407,Vitória de Santo Antão,83,173,90
+sem_sipra,2616308,Vicência,84,162,78
+sem_sipra,2607604,Ilha de Itamaracá,85,2,-83
+sem_sipra,2614857,Tamandaré,86,143,57
+sem_sipra,2612901,São Benedito do Sul,87,136,49
+sem_sipra,2609501,Nazaré da Mata,88,172,84
+sem_sipra,2606200,Goiana,89,183,94
+sem_sipra,2606804,Igarassu,90,179,89
+sem_sipra,2615409,Toritama,91,3,-88
+sem_sipra,2602308,Bonito,92,105,13
+sem_sipra,2609600,Olinda,93,4,-89
+sem_sipra,2605905,Gameleira,94,181,87
+sem_sipra,2605004,Cupira,95,5,-90
+sem_sipra,2615904,Tuparetama,96,144,48
+sem_sipra,2610707,Paulista,97,6,-91
+sem_sipra,2608206,Joaquim Nabuco,98,177,79
+sem_sipra,2605400,Feira Nova,99,8,-91
+sem_sipra,2608305,Jupi,100,10,-90
+sem_sipra,2611606,Recife,101,9,-92
+sem_sipra,2615706,Triunfo,102,11,-91
+sem_sipra,2614600,Tabira,103,12,-91
+sem_sipra,2607703,Itapetim,104,13,-91
+sem_sipra,2601607,Belém do São Francisco,105,20,-85
+sem_sipra,2612703,Santa Maria do Cambucá,106,24,-82
+sem_sipra,2614402,Solidão,107,16,-91
+sem_sipra,2602506,Brejinho,108,17,-91
+sem_sipra,2608057,Jatobá,109,19,-90
+sem_sipra,2611533,Quixaba,110,26,-84
+sem_sipra,2612471,Santa Cruz da Baixa Verde,111,28,-83
+sem_sipra,2603405,Calumbi,112,29,-83
+sem_sipra,2603306,Calçado,113,34,-79
+sem_sipra,2616183,Vertente do Lério,114,37,-77
+sem_sipra,2608255,Jucati,115,39,-76
+sem_sipra,2608404,Jurema,116,44,-72
+sem_sipra,2614501,Surubim,117,48,-69
+sem_sipra,2609105,Machados,118,46,-72
+sem_sipra,2614006,Serrita,119,50,-69
+sem_sipra,2604155,Casinhas,120,49,-71
+sem_sipra,2603207,Caetés,121,51,-70
+sem_sipra,2605202,Escada,122,180,58
+sem_sipra,2616001,Venturosa,123,54,-69
+sem_sipra,2601102,Araripina,124,55,-69
+sem_sipra,2611903,Rio Formoso,125,164,39
+sem_sipra,2600302,Agrestina,126,58,-68
+sem_sipra,2604908,Cumaru,127,61,-66
+sem_sipra,2604304,Cedro,128,56,-72
+sem_sipra,2600104,Afogados da Ingazeira,129,60,-69
+sem_sipra,2611804,Ribeirão,130,141,11
+sem_sipra,2616100,Verdejante,131,62,-69
+sem_sipra,2609907,Ouricuri,132,65,-67
+sem_sipra,2612554,Santa Filomena,133,64,-69
+sem_sipra,2616209,Vertentes,134,67,-67
+sem_sipra,2612455,Santa Cruz,135,68,-67
+sem_sipra,2600054,Abreu e Lima,136,71,-65
+sem_sipra,2608453,Lagoa do Carro,137,70,-67
+sem_sipra,2612802,Santa Terezinha,138,73,-65
+sem_sipra,2602704,Buenos Aires,139,153,14
+sem_sipra,2612307,Saloá,140,77,-63
+sem_sipra,2603504,Camocim de São Félix,141,79,-62
+sem_sipra,2607802,Itaquitinga,142,185,43
+sem_sipra,2610301,Paranatama,143,82,-61
+sem_sipra,2615607,Trindade,144,83,-61
+sem_sipra,2610400,Parnamirim,145,87,-58
+sem_sipra,2614303,Moreilândia,146,86,-60
+sem_sipra,2612406,Sanharó,147,89,-58
+sem_sipra,2604502,Chã Grande,148,91,-57
+sem_sipra,2608750,Lagoa Grande,149,93,-56
+sem_sipra,2608602,Lagoa do Ouro,150,96,-54
+sem_sipra,2613206,São João,151,101,-50
+sem_sipra,2608909,Limoeiro,152,103,-49
+sem_sipra,2613909,Serra Talhada,153,102,-51
+sem_sipra,2605707,Floresta,154,107,-47
+sem_sipra,2604007,Carpina,155,108,-47
+sem_sipra,2615102,Terezinha,156,106,-50
+sem_sipra,2607406,Itacuruba,157,109,-48
+sem_sipra,2610103,Palmeirina,158,112,-46
+sem_sipra,2607307,Ipubi,159,113,-46
+sem_sipra,2613800,São Vicente Férrer,160,115,-45
+sem_sipra,2614808,Tacaratu,161,116,-45
+sem_sipra,2608503,Lagoa de Itaenga,162,118,-44
+sem_sipra,2611101,Petrolina,163,123,-40
+sem_sipra,2602001,Bodocó,164,125,-39
+sem_sipra,2605806,Frei Miguelinho,165,124,-41
+sem_sipra,2601003,Angelim,166,126,-40
+sem_sipra,2605152,Dormentes,167,127,-40
+sem_sipra,2600203,Afrânio,168,132,-36
+sem_sipra,2615201,Terra Nova,169,133,-36
+sem_sipra,2606606,Ibimirim,170,137,-33
+sem_sipra,2613503,São José do Belmonte,171,147,-24
+sem_sipra,2614204,Sirinhaém,172,148,-24
+sem_sipra,2605301,Exu,173,152,-21
+sem_sipra,2609006,Macaparana,174,154,-20
+sem_sipra,2605509,Ferreiros,175,155,-20
+sem_sipra,2601300,Barra de Guabiraba,176,159,-17
+sem_sipra,2607752,Itapissuma,177,160,-17
+sem_sipra,2606309,Granito,178,163,-15
+sem_sipra,2601052,Araçoiaba,179,167,-12
+sem_sipra,2607000,Inajá,180,170,-10
+sem_sipra,2604403,Chã de Alegria,181,171,-10
+sem_sipra,2611002,Petrolândia,182,176,-6
+sem_sipra,2616506,Xexéu,183,178,-5
+sem_sipra,2607950,Jaqueira,184,182,-2
+sem_sipra,2604809,Cortês,185,184,-1

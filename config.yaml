@@ -1,0 +1,52 @@
+# Radar Fundiário — Configuração principal
+# Para rodar em outro estado: altere 'uf' e 'tribunal' abaixo.
+
+geo:
+  uf: PE
+  tribunal: TJPE
+
+pesos:
+  # Pesos padrão da combinação ponderada do escore (devem somar 1.0)
+  # Justificativa: peso maior ao indicador SIPRA pois reflete direito já reconhecido
+  # porém não efetivado; SIGEF e DataJud complementam com infra e litígio.
+  sipra: 0.40   # % famílias não tituladas em assentamentos
+  sigef: 0.35   # % área rural não certificada (malha vazia)
+  datajud: 0.25 # densidade de processos de conflito de posse
+
+datajud:
+  api_key_env: DATAJUD_API_KEY
+  # Classes TPU de interesse — verificadas no TJPE em 2026-07 via API DataJud.
+  # Atenção: o campo 'assuntos' NÃO é nested no ElasticSearch do DataJud;
+  # usar queries 'term' simples (não 'nested').
+  classes_tpu:
+    - 1707   # Reintegração / Manutenção de Posse
+    - 1709   # Interdito Proibitório
+    - 12138  # Requerimento de Reintegração de Posse
+    - 49     # Usucapião (rural)
+  # Assuntos TPU verificados no TJPE em 2026-07
+  assuntos_tpu:
+    - 10444  # Posse
+    - 10328  # Reintegração
+    - 10445  # Esbulho / Turbação / Ameaça
+    - 11412  # Conflito Fundiário Coletivo Rural
+    - 11413  # Conflito Fundiário Coletivo Urbano
+  max_results_por_municipio: 10000
+  page_size: 10000  # máximo permitido pela API
+
+sipra:
+  # URL de download do conjunto SIPRA em dados.gov.br
+  # Atualizado em 2024; verificar na página do catálogo se URL mudou.
+  url_csv: "https://dados.gov.br/dados/api/publico/conjuntos-dados/sistema-de-informacoes-de-projetos-de-reforma-agraria---sipra"
+  # Alternativa direta (shapefile/CSV da página de assentamentos):
+  url_relacao: "https://www.gov.br/incra/pt-br/assuntos/reforma-agraria/assentamentos-relacao-de-projetos"
+
+sigef:
+  # Download de shapefile de parcelas certificadas — sem login até confirmação
+  # Camada: "Parcelas Certificadas pelo INCRA - SIGEF"
+  base_url: "https://acervofundiario.incra.gov.br/i3geo/datadownload.htm"
+  geodownload_url: "https://acervofundiario.incra.gov.br/geodownload/geodados.php"
+
+dados:
+  raw_dir: "data/raw"
+  interim_dir: "data/interim"
+  processed_dir: "data/processed"

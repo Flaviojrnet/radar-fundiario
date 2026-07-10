@@ -1,0 +1,8 @@
+cenario,w_sipra,w_sigef,w_datajud,kendall_tau,kendall_pvalue,n_municipios_top10_mudam,maior_subida,maior_queda
+padrao,0.4,0.35,0.25,1.0,0.0,0,Camaragibe,Camaragibe
+so_sipra,0.8,0.1,0.1,0.9095,0.0,4,Itaquitinga,Fernando de Noronha
+so_sigef,0.1,0.8,0.1,0.4195,0.0,10,Solidão,Maraial
+so_datajud,0.1,0.1,0.8,0.5781,0.0,16,Petrolândia,Manari
+igualitario,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.955,0.0,4,Fernando de Noronha,Itaquitinga
+sem_datajud,0.5,0.5,0.0,0.8885,0.0,4,Terezinha,Maraial
+sem_sipra,0.0,0.6,0.4,0.2967,0.0,18,Recife,Primavera
